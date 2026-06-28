@@ -1,31 +1,53 @@
 <!DOCTYPE html>
-<html lang="ko"><head>
+<html lang="ko">
+<head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>코퍼스 — 고음연구소</title>
-  <meta name="description" content="고음연구소의 코퍼스 제품 목록. 음성학·일본어·L2 발음 연구를 위한 언어 데이터세트.">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>코퍼스 제품을 준비 중입니다 — 語音研究所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-</head><body class="lang-ko">
-<header><nav class="nav"><div class="container nav__inner">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
+</head>
+<body class="lang-ko">
+<header>
+<nav class="nav"><div class="container nav__inner">
   <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
-  <ul class="nav__links"><li><a href="index.html">홈</a></li><li><a href="corpora.html" class="active">코퍼스</a></li><li><a href="research.html">연구</a></li><li><a href="about.html">소개</a></li><li><a href="contact.html">문의</a></li></ul>
-  <div class="nav__lang"><a href="../jp/corpora.html">日本語</a><a href="../en/corpora.html">EN</a><a href="../ko/corpora.html" class="active">한국어</a><a href="../zh/corpora.html">中文</a></div>
-  <button class="nav__hamburger" aria-expanded="false"><span></span><span></span><span></span></button>
-</div></nav>
-<div class="nav__mobile"><a href="index.html">홈</a><a href="corpora.html">코퍼스</a><a href="research.html">연구</a><a href="about.html">소개</a><a href="contact.html">문의</a><div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/" class="active">한국어</a><a href="../zh/">中文</a></div></div>
-</header>
-<section class="corpora-hero"><div class="container"><span class="section-tag">언어 자료</span><h1>코퍼스 제품</h1><p>음성학 연구, 언어 분석, 언어 교육을 위한 고품질 언어 데이터세트입니다. 모든 코퍼스는 엄격한 방법론과 포괄적인 문서화를 통해 개발됩니다.</p></div></section>
-<section class="section"><div class="container">
-  <div class="filter-bar"><button class="filter-btn active" data-filter="all">전체</button><button class="filter-btn" data-filter="japanese">일본어</button><button class="filter-btn" data-filter="phonetics">음성학</button><button class="filter-btn" data-filter="l2">L2·SLA</button><button class="filter-btn" data-filter="acoustic">음향</button><button class="filter-btn" data-filter="discourse">담화</button></div>
-  <div class="corpus-grid">
-    <article class="corpus-card" data-tags="japanese frequency lexical"><p class="corpus-card__badge">일본어 · 어휘 빈도</p><h2 class="corpus-card__title">구어 일본어 빈도 데이터베이스</h2><p class="corpus-card__desc">대규모 자연 발화 코퍼스로 구축한 어휘 빈도 데이터베이스. 어휘 빈도·품사 정보·음운 전사·모라 수 포함. 어휘 연구·어휘 접근 연구·발음 교육에 적합합니다.</p><div class="corpus-card__tags"><span class="tag">빈도</span><span class="tag">어휘</span><span class="tag">일본어</span><span class="tag">음운</span></div><div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">이용 신청</a><a href="contact.html" class="btn btn--ghost btn--sm">샘플 데이터</a></div></article>
-    <article class="corpus-card" data-tags="phonetics speech connected"><p class="corpus-card__badge">음성학 · 연속 발화</p><h2 class="corpus-card__title">연속 발화 코퍼스</h2><p class="corpus-card__desc">동화·탈락·약형 등 연속 발화 현상을 어노테이션한 음성 코퍼스. 음운 전사·TextGrid 어노테이션·Praat 음향 계측 포함.</p><div class="corpus-card__tags"><span class="tag">연속 발화</span><span class="tag">음성학</span><span class="tag">TextGrid</span><span class="tag">Praat</span></div><div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">이용 신청</a><a href="contact.html" class="btn btn--ghost btn--sm">샘플 데이터</a></div></article>
-    <article class="corpus-card" data-tags="japanese discourse pragmatics"><p class="corpus-card__badge">일본어 · 담화</p><h2 class="corpus-card__title">일본어 담화 표지 데이터베이스</h2><p class="corpus-card__desc">구어 일본어의 담화 표지를 수집한 데이터베이스. 운율·화용론적 기능 분류 어노테이션 포함.</p><div class="corpus-card__tags"><span class="tag">담화</span><span class="tag">화용론</span><span class="tag">일본어</span><span class="tag">운율</span></div><div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">이용 신청</a><a href="contact.html" class="btn btn--ghost btn--sm">샘플 데이터</a></div></article>
-    <article class="corpus-card" data-tags="acoustic phonetics speech"><p class="corpus-card__badge">음향 · 특징량 추출</p><h2 class="corpus-card__title">음향 특징량 데이터세트</h2><p class="corpus-card__desc">대규모 음성 코퍼스에서 추출한 F0 궤적·포르만트(F1–F3)·HNR·스펙트럼 무게 중심·지속 시간·강도를 R·Python 분석용으로 정리.</p><div class="corpus-card__tags"><span class="tag">음향</span><span class="tag">F0</span><span class="tag">포르만트</span><span class="tag">HNR</span></div><div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">이용 신청</a><a href="contact.html" class="btn btn--ghost btn--sm">샘플 데이터</a></div></article>
-    <article class="corpus-card" data-tags="l2 pronunciation sla"><p class="corpus-card__badge">L2 음성 · SLA</p><h2 class="corpus-card__title">L2 발음 코퍼스</h2><p class="corpus-card__desc">일본어·한국어 모어 화자 영어 학습자의 발화 녹음·전사 데이터. 학습자 프로필·음운 오류 어노테이션·음향 계측 포함.</p><div class="corpus-card__tags"><span class="tag">L2</span><span class="tag">SLA</span><span class="tag">발음</span><span class="tag">영어</span></div><div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">이용 신청</a><a href="contact.html" class="btn btn--ghost btn--sm">샘플 데이터</a></div></article>
+  <ul class="nav__links">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="corpora.html" class=active if [ corpora = corpora ]>코퍼스</a></li>
+    <li><a href="research.html">연구</a></li>
+    <li><a href="about.html">소개</a></li>
+    <li><a href="contact.html">문의</a></li>
+  </ul>
+  <div class="nav__lang">
+    <a href="../jp/corpora.html" hreflang="ja">日本語</a>
+    <a href="../en/corpora.html" hreflang="en">EN</a>
+    <a href="../ko/corpora.html" hreflang="ko">한국어</a>
+    <a href="../zh/corpora.html" hreflang="zh">中文</a>
   </div>
-</div></section>
-<section class="section section--alt"><div class="container" style="max-width:680px;margin:0 auto;text-align:center;"><span class="section-tag">라이선스</span><h2 style="margin-bottom:16px;">데이터 이용 및 라이선스</h2><p style="margin-bottom:24px;">코퍼스는 비영리 학술 연구 라이선스로 제공됩니다. 상업적 라이선스 및 맞춤형 데이터세트 개발은 별도로 협의합니다.</p><a href="contact.html" class="btn btn--primary">라이선스 문의</a></div></section>
-<footer class="footer"><div class="container"><div class="footer__inner"><div><span class="footer__brand-name">語音研究所</span><p class="footer__brand-sub">고음연구소<br>합동회사 고음 운영<br>도쿄, 일본</p></div><div class="footer__col"><span class="footer__col-title">사이트</span><a href="index.html">홈</a><a href="corpora.html">코퍼스</a><a href="research.html">연구</a><a href="about.html">소개</a><a href="contact.html">문의</a></div><div class="footer__col"><span class="footer__col-title">언어</span><a href="../jp/">日本語</a><a href="../en/">English</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div><div class="footer__col"><span class="footer__col-title">링크</span><a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a></div></div><div class="footer__bottom"><p class="footer__copy">© 2025 합동회사 고음 / 語音研究所. All rights reserved.</p><p class="footer__legal">語音研究所 · 語音出版</p></div></div></footer>
-<script src="../assets/js/script.js"></script></body></html>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></nav>
+<div class="nav__mobile">
+  <a href="index.html">홈</a><a href="corpora.html">코퍼스</a><a href="research.html">연구</a><a href="about.html">소개</a><a href="contact.html">문의</a>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
+</div>
+</header>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">코퍼스 제품을 준비 중입니다</h1>
+    <p class="coming-soon__msg">현재 고음연구소의 코퍼스 제품을 준비 중입니다. 잠시 후 다시 방문해 주세요.</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">홈 →</a>
+  </div>
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
+</div></footer>
+<script src="../assets/js/script.js"></script>
+</body></html>

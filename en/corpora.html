@@ -1,225 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Corpora — Goon Research Institute</title>
-  <meta name="description" content="Browse spoken language corpora and linguistic datasets produced by Goon Research Institute, covering phonetics, Japanese, and L2 speech.">
-  <meta property="og:title" content="Corpora — Goon Research Institute">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://labphonlab.github.io/go-on-research/en/corpora.html">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corpora Coming Soon — 語音研究所</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
 </head>
-<body class="lang-en">
-
+<body class="">
 <header>
-<nav class="nav">
-  <div class="container nav__inner">
-    <a href="index.html" class="nav__brand">
-      <span class="nav__brand-ja">語音研究所</span>
-      <span class="nav__brand-en">Goon Research Institute</span>
-    </a>
-    <ul class="nav__links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="corpora.html" class="active">Corpora</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav__lang">
-      <a href="../jp/corpora.html" hreflang="ja">日本語</a>
-      <a href="../en/corpora.html" class="active">EN</a>
-      <a href="../ko/corpora.html" hreflang="ko">한국어</a>
-      <a href="../zh/corpora.html" hreflang="zh">中文</a>
-    </div>
-    <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+<nav class="nav"><div class="container nav__inner">
+  <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
+  <ul class="nav__links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="corpora.html" class=active if [ corpora = corpora ]>Corpora</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav__lang">
+    <a href="../jp/corpora.html" hreflang="ja">日本語</a>
+    <a href="../en/corpora.html" hreflang="en">EN</a>
+    <a href="../ko/corpora.html" hreflang="ko">한국어</a>
+    <a href="../zh/corpora.html" hreflang="zh">中文</a>
   </div>
-</nav>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></nav>
 <div class="nav__mobile">
-  <a href="index.html">Home</a>
-  <a href="corpora.html">Corpora</a>
-  <a href="research.html">Research</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
-  <div class="nav__mobile-lang">
-    <a href="../jp/">日本語</a>
-    <a href="../en/" class="active">EN</a>
-    <a href="../ko/">한국어</a>
-    <a href="../zh/">中文</a>
-  </div>
+  <a href="index.html">Home</a><a href="corpora.html">Corpora</a><a href="research.html">Research</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
 </div>
 </header>
-
-<section class="corpora-hero">
-  <div class="container">
-    <span class="section-tag">Linguistic Resources</span>
-    <h1>Corpus Products</h1>
-    <p>High-quality spoken language datasets for phonetic research, linguistic analysis, and language education. All corpora are developed with rigorous methodology and comprehensive documentation.</p>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">Corpora Coming Soon</h1>
+    <p class="coming-soon__msg">Our corpus products are currently in preparation. Please check back soon.</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">Home →</a>
   </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="filter-bar" role="group" aria-label="Filter corpora by topic">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="japanese">Japanese</button>
-      <button class="filter-btn" data-filter="phonetics">Phonetics</button>
-      <button class="filter-btn" data-filter="l2">L2 / SLA</button>
-      <button class="filter-btn" data-filter="acoustic">Acoustic</button>
-      <button class="filter-btn" data-filter="discourse">Discourse</button>
-    </div>
-
-    <div class="corpus-grid">
-      <!-- Card 1 -->
-      <article class="corpus-card" data-tags="japanese frequency lexical">
-        <p class="corpus-card__badge">Japanese · Lexical Frequency</p>
-        <h2 class="corpus-card__title">Spoken Japanese Frequency Database</h2>
-        <p class="corpus-card__desc">
-          A frequency-ranked lexical database derived from large-scale spontaneous spoken Japanese corpora. Provides lemma frequencies, part-of-speech distributions, phonological transcriptions, and mora counts. Designed for vocabulary research, lexical access studies, and pronunciation instruction.
-        </p>
-        <div class="corpus-card__tags">
-          <span class="tag">Frequency</span>
-          <span class="tag">Lexical</span>
-          <span class="tag">Japanese</span>
-          <span class="tag">Phonology</span>
-        </div>
-        <div class="corpus-card__actions">
-          <a href="contact.html" class="btn btn--outline btn--sm">Request Access</a>
-          <a href="contact.html" class="btn btn--ghost btn--sm">Sample Data</a>
-        </div>
-      </article>
-
-      <!-- Card 2 -->
-      <article class="corpus-card" data-tags="phonetics speech connected">
-        <p class="corpus-card__badge">Phonetics · Connected Speech</p>
-        <h2 class="corpus-card__title">Connected Speech Corpus</h2>
-        <p class="corpus-card__desc">
-          Annotated audio recordings documenting connected speech phenomena — assimilation, elision, liaison, weak forms — in spontaneous and read-aloud contexts. Includes phonetic transcriptions, TextGrid annotations, and acoustic measurements extracted using Praat.
-        </p>
-        <div class="corpus-card__tags">
-          <span class="tag">Connected Speech</span>
-          <span class="tag">Phonetics</span>
-          <span class="tag">TextGrid</span>
-          <span class="tag">Praat</span>
-        </div>
-        <div class="corpus-card__actions">
-          <a href="contact.html" class="btn btn--outline btn--sm">Request Access</a>
-          <a href="contact.html" class="btn btn--ghost btn--sm">Sample Data</a>
-        </div>
-      </article>
-
-      <!-- Card 3 -->
-      <article class="corpus-card" data-tags="japanese discourse pragmatics">
-        <p class="corpus-card__badge">Japanese · Discourse</p>
-        <h2 class="corpus-card__title">Japanese Discourse Marker Database</h2>
-        <p class="corpus-card__desc">
-          A structured database of discourse markers in spoken Japanese, with prosodic annotations and pragmatic function classifications. Suitable for discourse analysis, pragmatics research, and conversation analysis. Based on naturalistic speech data with inter-rater reliability validation.
-        </p>
-        <div class="corpus-card__tags">
-          <span class="tag">Discourse</span>
-          <span class="tag">Pragmatics</span>
-          <span class="tag">Japanese</span>
-          <span class="tag">Prosody</span>
-        </div>
-        <div class="corpus-card__actions">
-          <a href="contact.html" class="btn btn--outline btn--sm">Request Access</a>
-          <a href="contact.html" class="btn btn--ghost btn--sm">Sample Data</a>
-        </div>
-      </article>
-
-      <!-- Card 4 -->
-      <article class="corpus-card" data-tags="acoustic phonetics speech">
-        <p class="corpus-card__badge">Acoustic · Feature Extraction</p>
-        <h2 class="corpus-card__title">Acoustic Feature Dataset</h2>
-        <p class="corpus-card__desc">
-          Tabular datasets of extracted acoustic parameters — F0 trajectories, formant frequencies (F1–F3), harmonic-to-noise ratio (HNR), spectral center of gravity, duration, and intensity — from large-scale speech corpora. Formatted for analysis in R and Python.
-        </p>
-        <div class="corpus-card__tags">
-          <span class="tag">Acoustic</span>
-          <span class="tag">F0</span>
-          <span class="tag">Formants</span>
-          <span class="tag">HNR</span>
-        </div>
-        <div class="corpus-card__actions">
-          <a href="contact.html" class="btn btn--outline btn--sm">Request Access</a>
-          <a href="contact.html" class="btn btn--ghost btn--sm">Sample Data</a>
-        </div>
-      </article>
-
-      <!-- Card 5 -->
-      <article class="corpus-card" data-tags="l2 pronunciation sla">
-        <p class="corpus-card__badge">L2 Speech · SLA</p>
-        <h2 class="corpus-card__title">L2 Pronunciation Corpus</h2>
-        <p class="corpus-card__desc">
-          Recordings and transcriptions of non-native speech produced by Japanese and Korean learners of English. Includes detailed learner profiles, systematic phonological error annotations, and acoustic measurements for second language acquisition and pronunciation research.
-        </p>
-        <div class="corpus-card__tags">
-          <span class="tag">L2</span>
-          <span class="tag">SLA</span>
-          <span class="tag">Pronunciation</span>
-          <span class="tag">English</span>
-        </div>
-        <div class="corpus-card__actions">
-          <a href="contact.html" class="btn btn--outline btn--sm">Request Access</a>
-          <a href="contact.html" class="btn btn--ghost btn--sm">Sample Data</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Licensing note -->
-<section class="section section--alt">
-  <div class="container" style="max-width:680px; margin:0 auto; text-align:center;">
-    <span class="section-tag">Licensing</span>
-    <h2 style="margin-bottom:16px;">Data Access &amp; Licensing</h2>
-    <p style="margin-bottom:16px;">Our corpora are available for academic research under non-commercial licenses. Commercial licensing and custom dataset development are available on inquiry. All datasets are provided with documentation and usage guidelines.</p>
-    <p style="margin-bottom:24px;">For institutional subscriptions, educational licensing, or custom corpus development, please contact us directly.</p>
-    <a href="contact.html" class="btn btn--primary">Licensing Inquiries</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="footer__inner">
-      <div>
-        <span class="footer__brand-name">語音研究所</span>
-        <p class="footer__brand-sub">Goon Research Institute<br>operated by 合同会社語音<br>Tokyo, Japan</p>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Site</span>
-        <a href="index.html">Home</a>
-        <a href="corpora.html">Corpora</a>
-        <a href="research.html">Research</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Languages</span>
-        <a href="../jp/">日本語</a>
-        <a href="../en/">English</a>
-        <a href="../ko/">한국어</a>
-        <a href="../zh/">中文</a>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Links</span>
-        <a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a>
-        <a href="contact.html">Licensing</a>
-        <a href="contact.html">Inquiries</a>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <p class="footer__copy">© 2025 合同会社語音 / Goon Research Institute. All rights reserved.</p>
-      <p class="footer__legal">語音研究所 · 語音出版</p>
-    </div>
-  </div>
-</footer>
-
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
+</div></footer>
 <script src="../assets/js/script.js"></script>
-</body>
-</html>
+</body></html>

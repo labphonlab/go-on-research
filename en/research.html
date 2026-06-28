@@ -1,235 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research — Goon Research Institute</title>
-  <meta name="description" content="Research areas and selected publications from Goon Research Institute, covering phonetics, phonology, corpus linguistics, and speech science.">
-  <link rel="canonical" href="https://labphonlab.github.io/go-on-research/en/research.html">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Page Coming Soon — 語音研究所</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
 </head>
-<body class="lang-en">
-
+<body class="">
 <header>
-<nav class="nav">
-  <div class="container nav__inner">
-    <a href="index.html" class="nav__brand">
-      <span class="nav__brand-ja">語音研究所</span>
-      <span class="nav__brand-en">Goon Research Institute</span>
-    </a>
-    <ul class="nav__links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="corpora.html">Corpora</a></li>
-      <li><a href="research.html" class="active">Research</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav__lang">
-      <a href="../jp/research.html" hreflang="ja">日本語</a>
-      <a href="../en/research.html" class="active">EN</a>
-      <a href="../ko/research.html" hreflang="ko">한국어</a>
-      <a href="../zh/research.html" hreflang="zh">中文</a>
-    </div>
-    <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+<nav class="nav"><div class="container nav__inner">
+  <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
+  <ul class="nav__links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="corpora.html" class=active if [ research = corpora ]>Corpora</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav__lang">
+    <a href="../jp/research.html" hreflang="ja">日本語</a>
+    <a href="../en/research.html" hreflang="en">EN</a>
+    <a href="../ko/research.html" hreflang="ko">한국어</a>
+    <a href="../zh/research.html" hreflang="zh">中文</a>
   </div>
-</nav>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></nav>
 <div class="nav__mobile">
-  <a href="index.html">Home</a>
-  <a href="corpora.html">Corpora</a>
-  <a href="research.html">Research</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
-  <div class="nav__mobile-lang">
-    <a href="../jp/">日本語</a>
-    <a href="../en/" class="active">EN</a>
-    <a href="../ko/">한국어</a>
-    <a href="../zh/">中文</a>
-  </div>
+  <a href="index.html">Home</a><a href="corpora.html">Corpora</a><a href="research.html">Research</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
 </div>
 </header>
-
-<section class="corpora-hero">
-  <div class="container">
-    <span class="section-tag">Scholarly Inquiry</span>
-    <h1>Research</h1>
-    <p>Our research is grounded in the rigorous, evidence-based traditions of laboratory phonology and corpus linguistics, integrating computational methods with theoretical frameworks.</p>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">Research Page Coming Soon</h1>
+    <p class="coming-soon__msg">We are currently preparing our research overview and publications list. Please check back soon.</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">Home →</a>
   </div>
-</section>
-
-<!-- Research Areas -->
-<section class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Areas</span>
-      <h2>Research Programs</h2>
-    </div>
-    <div class="research-areas">
-      <div class="research-block">
-        <span class="research-block__label">01 — Corpus Phonetics</span>
-        <div class="research-block__content">
-          <h3>Spoken Language Corpora &amp; Corpus Phonetics</h3>
-          <p>We develop and analyze large-scale spoken language corpora using forced alignment, acoustic measurement, and statistical modeling. Current projects examine F0 peak alignment, prosodic phrasing, and disfluency acoustics in spontaneous American English and Japanese.</p>
-          <p>Primary tools: Praat, Parselmouth, Montreal Forced Aligner, R (lme4, brms, mgcv), Python.</p>
-          <p>Relevant corpora: Buckeye Corpus (American English), Corpus of Spontaneous Japanese (CSJ).</p>
-        </div>
-      </div>
-      <hr>
-      <div class="research-block">
-        <span class="research-block__label">02 — Phonetics &amp; Phonology</span>
-        <div class="research-block__content">
-          <h3>Phonetics &amp; Prosodic Phonology</h3>
-          <p>Theoretical and empirical work on intonation, prosodic structure, and tonal phonology. We engage with both Autosegmental-Metrical (AM) and command-and-response (Fujisaki) models, examining their predictions against large corpora.</p>
-          <p>Current focus: F0 contour modeling using the CSJ, comparison of AM and Fujisaki frameworks, prosodic domain effects on acoustic parameters.</p>
-        </div>
-      </div>
-      <hr>
-      <div class="research-block">
-        <span class="research-block__label">03 — AI &amp; Language</span>
-        <div class="research-block__content">
-          <h3>AI, Language Data, and Speech Technology</h3>
-          <p>Application of machine learning and large language models to phonetic and linguistic datasets. We explore how AI methods can augment corpus annotation, support automatic speech recognition research, and power educational tools.</p>
-          <p>We are particularly interested in the ethical dimensions of AI-generated speech and the implications of synthetic voice technology for linguistic research.</p>
-        </div>
-      </div>
-      <hr>
-      <div class="research-block">
-        <span class="research-block__label">04 — L2 Acquisition</span>
-        <div class="research-block__content">
-          <h3>Second Language Phonetics &amp; Acquisition</h3>
-          <p>Empirical research on the phonological learning trajectories of L2 learners, with a focus on Japanese and Korean learners of English. Topics include cross-linguistic transfer, lexical stress, vowel quality, and pronunciation intelligibility.</p>
-          <p>We also develop corpus-based instructional resources for pronunciation teaching, integrating acoustic evidence with pedagogical frameworks.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Publications -->
-<section class="section section--alt">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Publications</span>
-      <h2>Selected Publications</h2>
-    </div>
-    <div class="pub-list">
-      <div class="pub-item">
-        <span class="pub-year">2026</span>
-        <div>
-          <p class="pub-title">Acoustic Correlates of Self-Repair Disfluencies in Spontaneous American English: Evidence from the Buckeye Corpus</p>
-          <p class="pub-details"><span class="pub-journal">Proceedings of Interspeech 2026</span> · Ishihara, T.</p>
-        </div>
-      </div>
-      <div class="pub-item">
-        <span class="pub-year">2025</span>
-        <div>
-          <p class="pub-title">F0 Peak Alignment Variability in Spontaneous American English: A Corpus-Based Study</p>
-          <p class="pub-details"><span class="pub-journal">Journal of Phonetics</span> · Ishihara, T.</p>
-        </div>
-      </div>
-      <div class="pub-item">
-        <span class="pub-year">2025</span>
-        <div>
-          <p class="pub-title">Communicative Priority and Phonological Competition in Korean: A Corpus-Based Account Using the Communicative Priority Index</p>
-          <p class="pub-details"><span class="pub-journal">Phonetica</span> · Ishihara, T.</p>
-        </div>
-      </div>
-      <div class="pub-item">
-        <span class="pub-year">2024</span>
-        <div>
-          <p class="pub-title">Autosegmental-Metrical vs. Fujisaki Frameworks for F0 Contour Modeling: Evidence from the Corpus of Spontaneous Japanese</p>
-          <p class="pub-details"><span class="pub-journal">Phonetica</span> · Ishihara, T.</p>
-        </div>
-      </div>
-      <div class="pub-item">
-        <span class="pub-year">2024</span>
-        <div>
-          <p class="pub-title">Lexical Importance in L2 English: Integrating Phonological Vulnerability and Communicative Load</p>
-          <p class="pub-details"><span class="pub-journal">Bilingualism: Language and Cognition</span> · Ishihara, T.</p>
-        </div>
-      </div>
-      <div class="pub-item">
-        <span class="pub-year">2023</span>
-        <div>
-          <p class="pub-title">Acoustic Re-encoding after Self-Repair: Duration and Intensity Effects in Spontaneous Speech</p>
-          <p class="pub-details"><span class="pub-journal">Speech Communication</span> · Ishihara, T.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Infrastructure -->
-<section class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Infrastructure</span>
-      <h2>Research Infrastructure</h2>
-    </div>
-    <div class="areas-grid">
-      <div class="area-card">
-        <span class="area-card__icon">🔬</span>
-        <h3 class="area-card__title">Acoustic Analysis</h3>
-        <p class="area-card__desc">Praat, Parselmouth (Python), Montreal Forced Aligner for large-scale forced alignment and acoustic feature extraction.</p>
-      </div>
-      <div class="area-card">
-        <span class="area-card__icon">📊</span>
-        <h3 class="area-card__title">Statistical Modeling</h3>
-        <p class="area-card__desc">R with lme4, brms (Bayesian), and mgcv (GAMs) for mixed-effects models and nonlinear trajectory analysis.</p>
-      </div>
-      <div class="area-card">
-        <span class="area-card__icon">🗂️</span>
-        <h3 class="area-card__title">Corpus Processing</h3>
-        <p class="area-card__desc">Python-based pipelines for corpus annotation, format conversion, and large-scale data management.</p>
-      </div>
-      <div class="area-card">
-        <span class="area-card__icon">🤖</span>
-        <h3 class="area-card__title">AI Integration</h3>
-        <p class="area-card__desc">Large language models and neural networks for corpus annotation assistance, speech synthesis research, and NLP tasks.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="footer__inner">
-      <div>
-        <span class="footer__brand-name">語音研究所</span>
-        <p class="footer__brand-sub">Goon Research Institute<br>operated by 合同会社語音<br>Tokyo, Japan</p>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Site</span>
-        <a href="index.html">Home</a>
-        <a href="corpora.html">Corpora</a>
-        <a href="research.html">Research</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Languages</span>
-        <a href="../jp/">日本語</a>
-        <a href="../en/">English</a>
-        <a href="../ko/">한국어</a>
-        <a href="../zh/">中文</a>
-      </div>
-      <div class="footer__col">
-        <span class="footer__col-title">Links</span>
-        <a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a>
-        <a href="contact.html">Licensing</a>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <p class="footer__copy">© 2025 合同会社語音 / Goon Research Institute. All rights reserved.</p>
-      <p class="footer__legal">語音研究所 · 語音出版</p>
-    </div>
-  </div>
-</footer>
-
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
+</div></footer>
 <script src="../assets/js/script.js"></script>
-</body>
-</html>
+</body></html>

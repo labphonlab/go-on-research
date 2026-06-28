@@ -2,106 +2,52 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>研究 — 語音研究所</title>
-  <meta name="description" content="語音研究所の研究領域・業績一覧。音声学・音韻論・コーパス言語学・音声科学。">
-  <link rel="canonical" href="https://labphonlab.github.io/go-on-research/jp/research.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>研究情報を準備中です — 語音研究所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
 </head>
 <body class="lang-ja">
 <header>
 <nav class="nav"><div class="container nav__inner">
   <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
   <ul class="nav__links">
-    <li><a href="index.html">トップ</a></li><li><a href="corpora.html">コーパス</a></li>
-    <li><a href="research.html" class="active">研究</a></li><li><a href="about.html">概要</a></li><li><a href="contact.html">お問い合わせ</a></li>
+    <li><a href="index.html">トップ</a></li>
+    <li><a href="corpora.html" class=active if [ research = corpora ]>コーパス</a></li>
+    <li><a href="research.html">研究</a></li>
+    <li><a href="about.html">概要</a></li>
+    <li><a href="contact.html">お問い合わせ</a></li>
   </ul>
-  <div class="nav__lang"><a href="../jp/research.html" class="active">日本語</a><a href="../en/research.html">EN</a><a href="../ko/research.html">한국어</a><a href="../zh/research.html">中文</a></div>
-  <button class="nav__hamburger" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav__lang">
+    <a href="../jp/research.html" hreflang="ja">日本語</a>
+    <a href="../en/research.html" hreflang="en">EN</a>
+    <a href="../ko/research.html" hreflang="ko">한국어</a>
+    <a href="../zh/research.html" hreflang="zh">中文</a>
+  </div>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></nav>
 <div class="nav__mobile">
   <a href="index.html">トップ</a><a href="corpora.html">コーパス</a><a href="research.html">研究</a><a href="about.html">概要</a><a href="contact.html">お問い合わせ</a>
-  <div class="nav__mobile-lang"><a href="../jp/" class="active">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
 </div>
 </header>
-<section class="corpora-hero"><div class="container">
-  <span class="section-tag">学術研究</span><h1>研究</h1>
-  <p>実験音韻論・コーパス言語学の実証的伝統に基づき、理論的枠組みと計算論的手法を統合した研究を行っています。</p>
-</div></section>
-<section class="section"><div class="container">
-  <div class="section-header"><span class="section-tag">領域</span><h2>研究プログラム</h2></div>
-  <div class="research-areas">
-    <div class="research-block">
-      <span class="research-block__label">01 — コーパス音声学</span>
-      <div class="research-block__content">
-        <h3>音声言語コーパス・コーパス音声学</h3>
-        <p>強制アライメント・音響計測・統計モデリングを用いた大規模音声コーパスの分析。F0ピーク位置・プロソディ句境界・自然発話英語および日本語の非流暢性音響特性を研究中。</p>
-        <p>主要ツール：Praat, Parselmouth, Montreal Forced Aligner, R (lme4, brms, mgcv), Python。</p>
-      </div>
-    </div>
-    <hr>
-    <div class="research-block">
-      <span class="research-block__label">02 — 音声学・音韻論</span>
-      <div class="research-block__content">
-        <h3>音声学・プロソディ音韻論</h3>
-        <p>イントネーション・プロソディ構造・声調音韻論の理論的・実証的研究。自律分節-韻律(AM)モデルと藤崎モデルの比較検討。</p>
-        <p>現在の焦点：CSJを用いたF0輪郭モデリング・プロソディ領域効果の音響計測。</p>
-      </div>
-    </div>
-    <hr>
-    <div class="research-block">
-      <span class="research-block__label">03 — AI・言語</span>
-      <div class="research-block__content">
-        <h3>AI・言語データ・音声技術</h3>
-        <p>機械学習・大規模言語モデルの音声学的・言語学的データへの応用。コーパスアノテーション支援・音声合成研究・NLPタスクへの活用を探求しています。</p>
-        <p>AI生成音声の倫理的側面や合成音声技術が言語研究に与える影響にも関心を持っています。</p>
-      </div>
-    </div>
-    <hr>
-    <div class="research-block">
-      <span class="research-block__label">04 — L2習得</span>
-      <div class="research-block__content">
-        <h3>第二言語音声学・習得研究</h3>
-        <p>日本語・韓国語母語話者英語学習者の音韻習得過程の実証研究。言語間転移・語強勢・母音の質・発音の明瞭度に焦点を当てています。</p>
-        <p>コーパスベースの発音教育教材開発も行っています。</p>
-      </div>
-    </div>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">研究情報を準備中です</h1>
+    <p class="coming-soon__msg">現在、研究内容・論文リストを整備中です。公開までしばらくお待ちください。</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">トップ →</a>
   </div>
-</div></section>
-<section class="section section--alt"><div class="container">
-  <div class="section-header"><span class="section-tag">業績</span><h2>主要論文・発表</h2></div>
-  <div class="pub-list">
-    <div class="pub-item"><span class="pub-year">2026</span><div>
-      <p class="pub-title">自然発話英語における言い直し非流暢性の音響的相関：Buckeye Corpusからの証拠</p>
-      <p class="pub-details"><span class="pub-journal">Interspeech 2026</span> · 石原武</p>
-    </div></div>
-    <div class="pub-item"><span class="pub-year">2025</span><div>
-      <p class="pub-title">自然発話英語におけるF0ピーク位置の変異：コーパス研究</p>
-      <p class="pub-details"><span class="pub-journal">Journal of Phonetics</span> · 石原武</p>
-    </div></div>
-    <div class="pub-item"><span class="pub-year">2025</span><div>
-      <p class="pub-title">韓国語における伝達優先度と音韻競合：コーパスベースの分析</p>
-      <p class="pub-details"><span class="pub-journal">Phonetica</span> · 石原武</p>
-    </div></div>
-    <div class="pub-item"><span class="pub-year">2024</span><div>
-      <p class="pub-title">F0輪郭モデリングにおけるAMモデルと藤崎モデルの比較：CSJからの証拠</p>
-      <p class="pub-details"><span class="pub-journal">Phonetica</span> · 石原武</p>
-    </div></div>
-    <div class="pub-item"><span class="pub-year">2024</span><div>
-      <p class="pub-title">L2英語における語彙的重要性：音韻的脆弱性と伝達負荷の統合</p>
-      <p class="pub-details"><span class="pub-journal">Bilingualism: Language and Cognition</span> · 石原武</p>
-    </div></div>
-  </div>
-</div></section>
+</main>
 <footer class="footer"><div class="container">
-  <div class="footer__inner">
-    <div><span class="footer__brand-name">語音研究所</span><p class="footer__brand-sub">Goon Research Institute<br>合同会社語音 運営<br>東京都</p></div>
-    <div class="footer__col"><span class="footer__col-title">サイト</span><a href="index.html">トップ</a><a href="corpora.html">コーパス</a><a href="research.html">研究</a><a href="about.html">概要</a><a href="contact.html">お問い合わせ</a></div>
-    <div class="footer__col"><span class="footer__col-title">言語</span><a href="../jp/">日本語</a><a href="../en/">English</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
-    <div class="footer__col"><span class="footer__col-title">リンク</span><a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a></div>
-  </div>
-  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p><p class="footer__legal">語音研究所 · 語音出版</p></div>
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
 </div></footer>
 <script src="../assets/js/script.js"></script>
 </body></html>

@@ -2,17 +2,17 @@
 <html lang="zh-Hans">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>语料库 — 語音研究所</title>
-  <meta name="description" content="語音研究所语料库产品目录，包含口语日语频率数据库、连续语音语料库、声学特征数据集等。">
-  <link rel="canonical" href="https://labphonlab.github.io/go-on-research/zh/corpora.html">
-  <link rel="alternate" hreflang="ja" href="https://labphonlab.github.io/go-on-research/jp/corpora.html">
-  <link rel="alternate" hreflang="en" href="https://labphonlab.github.io/go-on-research/en/corpora.html">
-  <link rel="alternate" hreflang="ko" href="https://labphonlab.github.io/go-on-research/ko/corpora.html">
-  <link rel="alternate" hreflang="zh" href="https://labphonlab.github.io/go-on-research/zh/corpora.html">
+  <title>语料库产品准备中 — 語音研究所</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
 </head>
 <body class="lang-zh">
 <header>
@@ -20,7 +20,7 @@
   <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
   <ul class="nav__links">
     <li><a href="index.html">首页</a></li>
-    <li><a href="corpora.html" class="active">语料库</a></li>
+    <li><a href="corpora.html" class=active if [ corpora = corpora ]>语料库</a></li>
     <li><a href="research.html">研究</a></li>
     <li><a href="about.html">关于</a></li>
     <li><a href="contact.html">联系</a></li>
@@ -29,85 +29,25 @@
     <a href="../jp/corpora.html" hreflang="ja">日本語</a>
     <a href="../en/corpora.html" hreflang="en">EN</a>
     <a href="../ko/corpora.html" hreflang="ko">한국어</a>
-    <a href="../zh/corpora.html" class="active">中文</a>
+    <a href="../zh/corpora.html" hreflang="zh">中文</a>
   </div>
-  <button class="nav__hamburger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></nav>
 <div class="nav__mobile">
   <a href="index.html">首页</a><a href="corpora.html">语料库</a><a href="research.html">研究</a><a href="about.html">关于</a><a href="contact.html">联系</a>
-  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/" class="active">中文</a></div>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
 </div>
 </header>
-
-<section class="corpora-hero"><div class="container">
-  <span class="section-tag">语言资源</span>
-  <h1>语料库产品</h1>
-  <p>为语音学研究、语言分析与语言教育精心构建的高质量语言数据集，所有语料库均遵循严格的方法论与完整的文档规范。</p>
-</div></section>
-
-<section class="section"><div class="container">
-  <div class="filter-bar">
-    <button class="filter-btn active" data-filter="all">全部</button>
-    <button class="filter-btn" data-filter="japanese">日语</button>
-    <button class="filter-btn" data-filter="phonetics">语音学</button>
-    <button class="filter-btn" data-filter="l2">L2·SLA</button>
-    <button class="filter-btn" data-filter="acoustic">声学</button>
-    <button class="filter-btn" data-filter="discourse">话语</button>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">语料库产品准备中</h1>
+    <p class="coming-soon__msg">我们正在整备语料库产品，敬请期待。</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">首页 →</a>
   </div>
-  <div class="corpus-grid">
-    <article class="corpus-card" data-tags="japanese frequency lexical">
-      <p class="corpus-card__badge">日语 · 词频</p>
-      <h2 class="corpus-card__title">口语日语词频数据库</h2>
-      <p class="corpus-card__desc">基于大规模自然口语语料库构建的词频数据库，包含词频统计、词性信息、音系转写及拍数。适用于词汇研究、词汇习得研究与发音教育。</p>
-      <div class="corpus-card__tags"><span class="tag">词频</span><span class="tag">词汇</span><span class="tag">日语</span><span class="tag">音系</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">申请使用</a><a href="contact.html" class="btn btn--ghost btn--sm">样本数据</a></div>
-    </article>
-    <article class="corpus-card" data-tags="phonetics speech connected">
-      <p class="corpus-card__badge">语音学 · 连续语音</p>
-      <h2 class="corpus-card__title">连续语音语料库</h2>
-      <p class="corpus-card__desc">标注了同化、脱落、弱化等连续语音现象的语音语料库，包含音系转写、TextGrid标注及Praat声学测量数据。</p>
-      <div class="corpus-card__tags"><span class="tag">连续语音</span><span class="tag">语音学</span><span class="tag">TextGrid</span><span class="tag">Praat</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">申请使用</a><a href="contact.html" class="btn btn--ghost btn--sm">样本数据</a></div>
-    </article>
-    <article class="corpus-card" data-tags="japanese discourse pragmatics">
-      <p class="corpus-card__badge">日语 · 话语</p>
-      <h2 class="corpus-card__title">日语话语标记数据库</h2>
-      <p class="corpus-card__desc">收集口语日语话语标记的数据库，包含韵律与语用功能分类标注，适用于话语分析与语用学研究。</p>
-      <div class="corpus-card__tags"><span class="tag">话语</span><span class="tag">语用学</span><span class="tag">日语</span><span class="tag">韵律</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">申请使用</a><a href="contact.html" class="btn btn--ghost btn--sm">样本数据</a></div>
-    </article>
-    <article class="corpus-card" data-tags="acoustic phonetics speech">
-      <p class="corpus-card__badge">声学 · 特征提取</p>
-      <h2 class="corpus-card__title">声学特征数据集</h2>
-      <p class="corpus-card__desc">从大规模语音语料库提取的F0轨迹、共振峰(F1–F3)、HNR、频谱重心、时长及强度数据，整理为R·Python分析格式。</p>
-      <div class="corpus-card__tags"><span class="tag">声学</span><span class="tag">F0</span><span class="tag">共振峰</span><span class="tag">HNR</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">申请使用</a><a href="contact.html" class="btn btn--ghost btn--sm">样本数据</a></div>
-    </article>
-    <article class="corpus-card" data-tags="l2 pronunciation sla">
-      <p class="corpus-card__badge">L2语音 · SLA</p>
-      <h2 class="corpus-card__title">L2发音语料库</h2>
-      <p class="corpus-card__desc">日语·韩语母语者英语学习者的发音录音与转写数据，包含学习者档案、音系错误标注及声学测量。</p>
-      <div class="corpus-card__tags"><span class="tag">L2</span><span class="tag">SLA</span><span class="tag">发音</span><span class="tag">英语</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">申请使用</a><a href="contact.html" class="btn btn--ghost btn--sm">样本数据</a></div>
-    </article>
-  </div>
-</div></section>
-
-<section class="section section--alt"><div class="container" style="max-width:680px;margin:0 auto;text-align:center;">
-  <span class="section-tag">授权</span>
-  <h2 style="margin-bottom:16px;">数据使用与授权</h2>
-  <p style="margin-bottom:24px;">语料库以非营利学术研究许可证提供。商业授权及定制数据集开发需另行协商。</p>
-  <a href="contact.html" class="btn btn--primary">授权咨询</a>
-</div></section>
-
+</main>
 <footer class="footer"><div class="container">
-  <div class="footer__inner">
-    <div><span class="footer__brand-name">語音研究所</span><p class="footer__brand-sub">语音研究所<br>合同会社語音运营<br>东京，日本</p></div>
-    <div class="footer__col"><span class="footer__col-title">网站</span><a href="index.html">首页</a><a href="corpora.html">语料库</a><a href="research.html">研究</a><a href="about.html">关于</a><a href="contact.html">联系</a></div>
-    <div class="footer__col"><span class="footer__col-title">语言</span><a href="../jp/">日本語</a><a href="../en/">English</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
-    <div class="footer__col"><span class="footer__col-title">链接</span><a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a></div>
-  </div>
-  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p><p class="footer__legal">語音研究所 · 語音出版</p></div>
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
 </div></footer>
 <script src="../assets/js/script.js"></script>
 </body></html>

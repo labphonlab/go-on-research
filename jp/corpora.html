@@ -2,95 +2,52 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>コーパス — 語音研究所</title>
-  <meta name="description" content="語音研究所のコーパス製品一覧。音声学・日本語・L2発音研究のための言語データセット。">
-  <link rel="canonical" href="https://labphonlab.github.io/go-on-research/jp/corpora.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>コーパス製品を準備中です — 語音研究所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .coming-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;text-align:center;padding:60px 24px;}
+    .coming-soon__icon{font-size:3rem;margin-bottom:24px;opacity:0.35;}
+    .coming-soon__title{font-family:var(--font-serif);font-size:2rem;margin-bottom:16px;}
+    .coming-soon__msg{color:var(--color-text-muted);max-width:420px;line-height:1.8;}
+  </style>
 </head>
 <body class="lang-ja">
 <header>
 <nav class="nav"><div class="container nav__inner">
   <a href="index.html" class="nav__brand"><span class="nav__brand-ja">語音研究所</span><span class="nav__brand-en">Goon Research Institute</span></a>
   <ul class="nav__links">
-    <li><a href="index.html">トップ</a></li><li><a href="corpora.html" class="active">コーパス</a></li>
-    <li><a href="research.html">研究</a></li><li><a href="about.html">概要</a></li><li><a href="contact.html">お問い合わせ</a></li>
+    <li><a href="index.html">トップ</a></li>
+    <li><a href="corpora.html" class=active if [ corpora = corpora ]>コーパス</a></li>
+    <li><a href="research.html">研究</a></li>
+    <li><a href="about.html">概要</a></li>
+    <li><a href="contact.html">お問い合わせ</a></li>
   </ul>
-  <div class="nav__lang"><a href="../jp/" class="active">日本語</a><a href="../en/corpora.html">EN</a><a href="../ko/corpora.html">한국어</a><a href="../zh/corpora.html">中文</a></div>
-  <button class="nav__hamburger" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav__lang">
+    <a href="../jp/corpora.html" hreflang="ja">日本語</a>
+    <a href="../en/corpora.html" hreflang="en">EN</a>
+    <a href="../ko/corpora.html" hreflang="ko">한국어</a>
+    <a href="../zh/corpora.html" hreflang="zh">中文</a>
+  </div>
+  <button class="nav__hamburger" aria-label="menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></nav>
 <div class="nav__mobile">
   <a href="index.html">トップ</a><a href="corpora.html">コーパス</a><a href="research.html">研究</a><a href="about.html">概要</a><a href="contact.html">お問い合わせ</a>
-  <div class="nav__mobile-lang"><a href="../jp/" class="active">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
+  <div class="nav__mobile-lang"><a href="../jp/">日本語</a><a href="../en/">EN</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
 </div>
 </header>
-<section class="corpora-hero"><div class="container">
-  <span class="section-tag">言語リソース</span>
-  <h1>コーパス製品</h1>
-  <p>音声学研究・言語分析・言語教育のために厳選された高品質な言語データセットです。すべて詳細なドキュメント付きで提供されます。</p>
-</div></section>
-<section class="section"><div class="container">
-  <div class="filter-bar">
-    <button class="filter-btn active" data-filter="all">すべて</button>
-    <button class="filter-btn" data-filter="japanese">日本語</button>
-    <button class="filter-btn" data-filter="phonetics">音声学</button>
-    <button class="filter-btn" data-filter="l2">L2・SLA</button>
-    <button class="filter-btn" data-filter="acoustic">音響</button>
-    <button class="filter-btn" data-filter="discourse">談話</button>
+<main>
+  <div class="coming-soon">
+    <div class="coming-soon__icon">◐</div>
+    <h1 class="coming-soon__title">コーパス製品を準備中です</h1>
+    <p class="coming-soon__msg">現在、語音研究所のコーパス製品を鋭意整備中です。公開までしばらくお待ちください。</p>
+    <a href="index.html" class="btn btn--outline" style="margin-top:32px;">トップ →</a>
   </div>
-  <div class="corpus-grid">
-    <article class="corpus-card" data-tags="japanese frequency lexical">
-      <p class="corpus-card__badge">日本語 · 語彙頻度</p>
-      <h2 class="corpus-card__title">話し言葉日本語頻度データベース</h2>
-      <p class="corpus-card__desc">大規模自然発話コーパスから構築した語彙頻度データベース。語彙頻度・品詞情報・音韻転写・モーラ数を収録。語彙研究・語彙アクセス研究・発音教育に適します。</p>
-      <div class="corpus-card__tags"><span class="tag">頻度</span><span class="tag">語彙</span><span class="tag">日本語</span><span class="tag">音韻</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">アクセス申請</a><a href="contact.html" class="btn btn--ghost btn--sm">サンプル</a></div>
-    </article>
-    <article class="corpus-card" data-tags="phonetics speech connected">
-      <p class="corpus-card__badge">音声学 · 連続発話</p>
-      <h2 class="corpus-card__title">連続発話コーパス</h2>
-      <p class="corpus-card__desc">同化・省略・弱形など連続発話現象をアノテーションした音声録音。音韻転写・TextGridアノテーション・Praatによる音響計測を含みます。</p>
-      <div class="corpus-card__tags"><span class="tag">連続発話</span><span class="tag">音声学</span><span class="tag">TextGrid</span><span class="tag">Praat</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">アクセス申請</a><a href="contact.html" class="btn btn--ghost btn--sm">サンプル</a></div>
-    </article>
-    <article class="corpus-card" data-tags="japanese discourse pragmatics">
-      <p class="corpus-card__badge">日本語 · 談話</p>
-      <h2 class="corpus-card__title">日本語談話標識データベース</h2>
-      <p class="corpus-card__desc">話し言葉日本語の談話標識を収集したデータベース。プロソディ・語用論的機能分類付き。談話分析・語用論研究・会話分析に適します。</p>
-      <div class="corpus-card__tags"><span class="tag">談話</span><span class="tag">語用論</span><span class="tag">日本語</span><span class="tag">プロソディ</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">アクセス申請</a><a href="contact.html" class="btn btn--ghost btn--sm">サンプル</a></div>
-    </article>
-    <article class="corpus-card" data-tags="acoustic phonetics speech">
-      <p class="corpus-card__badge">音響 · 特徴量抽出</p>
-      <h2 class="corpus-card__title">音響特徴量データセット</h2>
-      <p class="corpus-card__desc">大規模音声コーパスから抽出したF0軌跡・フォルマント(F1–F3)・HNR・スペクトル重心・持続時間・強度をR・Python分析用に整形した表データ。</p>
-      <div class="corpus-card__tags"><span class="tag">音響</span><span class="tag">F0</span><span class="tag">フォルマント</span><span class="tag">HNR</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">アクセス申請</a><a href="contact.html" class="btn btn--ghost btn--sm">サンプル</a></div>
-    </article>
-    <article class="corpus-card" data-tags="l2 pronunciation sla">
-      <p class="corpus-card__badge">L2音声 · SLA</p>
-      <h2 class="corpus-card__title">L2発音コーパス</h2>
-      <p class="corpus-card__desc">日本語・韓国語母語話者英語学習者の発話録音・転写データ。学習者プロフィール・音韻エラーアノテーション・音響計測付き。</p>
-      <div class="corpus-card__tags"><span class="tag">L2</span><span class="tag">SLA</span><span class="tag">発音</span><span class="tag">英語</span></div>
-      <div class="corpus-card__actions"><a href="contact.html" class="btn btn--outline btn--sm">アクセス申請</a><a href="contact.html" class="btn btn--ghost btn--sm">サンプル</a></div>
-    </article>
-  </div>
-</div></section>
-<section class="section section--alt"><div class="container" style="max-width:680px;margin:0 auto;text-align:center;">
-  <span class="section-tag">ライセンス</span>
-  <h2 style="margin-bottom:16px;">データアクセス・ライセンス</h2>
-  <p style="margin-bottom:16px;">コーパスは非商用学術研究ライセンスで提供されます。商用ライセンスおよびカスタムデータセット開発は個別対応いたします。</p>
-  <a href="contact.html" class="btn btn--primary">ライセンスのお問い合わせ</a>
-</div></section>
+</main>
 <footer class="footer"><div class="container">
-  <div class="footer__inner">
-    <div><span class="footer__brand-name">語音研究所</span><p class="footer__brand-sub">Goon Research Institute<br>合同会社語音 運営<br>東京都</p></div>
-    <div class="footer__col"><span class="footer__col-title">サイト</span><a href="index.html">トップ</a><a href="corpora.html">コーパス</a><a href="research.html">研究</a><a href="about.html">概要</a><a href="contact.html">お問い合わせ</a></div>
-    <div class="footer__col"><span class="footer__col-title">言語</span><a href="../jp/">日本語</a><a href="../en/">English</a><a href="../ko/">한국어</a><a href="../zh/">中文</a></div>
-    <div class="footer__col"><span class="footer__col-title">リンク</span><a href="https://github.com/labphonlab" target="_blank" rel="noopener">GitHub</a><a href="contact.html">ライセンス</a></div>
-  </div>
-  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p><p class="footer__legal">語音研究所 · 語音出版</p></div>
+  <div class="footer__bottom"><p class="footer__copy">© 2025 合同会社語音 / 語音研究所. All rights reserved.</p></div>
 </div></footer>
 <script src="../assets/js/script.js"></script>
 </body></html>
