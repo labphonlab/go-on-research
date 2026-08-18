@@ -1,54 +1,40 @@
-# 語音研究所 / Goon Research Institute
+# go-on-research
 
-Official multilingual website for **語音研究所** (Goon Research Institute), operated by 合同会社語音.
+このリポジトリが配信していた「語音研究所 / Goon Research Institute」サイトは、
+**合同会社語音の公式サイトへ統合しました**。
 
-**Live site:** https://labphonlab.github.io/go-on-research/
+- 統合先: https://labphonlab.github.io/go-on-llc/ （リポジトリ: [labphonlab/go-on-llc](https://github.com/labphonlab/go-on-llc)）
+- 独自ドメイン `goonresearch.jp` の開通後は、そちらへ自動で転送されます。
 
-## About
+現在このリポジトリが配信するのは `index.html` と `404.html` の2枚だけで、
+どちらも統合先へリダイレクトします。旧URL（`/jp/` `/en/` `/ko/` `/zh/` `/speechlab/`
+とその下位ページ）は GitHub Pages が `404.html` を返すため、まとめて転送されます。
 
-語音研究所 is an academic research organization specializing in:
-- Phonetics & Phonology
-- Corpus Linguistics
-- Speech Science
-- Second Language Acquisition
-- AI & Language Data
+## なぜ統合したか
 
-## Languages
+旧サイトはテンプレート生成時のサンプル内容が実データに差し替わらないまま公開されていました。
 
-| Language | Path |
-|----------|------|
-| 日本語 | `/jp/` |
-| English | `/en/` |
-| 한국어 | `/ko/` |
-| 中文 | `/zh/` |
+- **業績欄に、掲載されていない論文が4件**（Interspeech 2026 / Journal of Phonetics 2025 /
+  Phonetica 2025 / Phonetica 2024）掲載誌名と年つきで並んでいた。いずれも実際は投稿中・
+  査読中か、対応する研究が存在しないもの
+- **著者名が「石原武」**（正しくは石原健）
+- **SpeechLab の「App Store で入手」がプレースホルダー**（`id0000000000`）。アプリは未公開
+- トップに並ぶ「コーパス製品」5点のリンク先は、いずれも「準備中です」
 
-## Structure
+公開サイトに存在しない業績が載っている状態を解消するのが第一の目的です。あわせて、
+公式サイトと役割が重複していた問題も解消しました。
 
-```
-/
-├── index.html          # Language selector root
-├── assets/
-│   ├── css/style.css   # Shared stylesheet
-│   └── js/script.js    # Shared JavaScript
-├── en/                 # English pages
-├── jp/                 # Japanese pages
-├── ko/                 # Korean pages
-└── zh/                 # Chinese pages
+## 旧サイトの内容を取り出す
+
+削除ではなく履歴に残してあります。統合直前の状態はコミット `22ccec5` です。
+
+```bash
+git show 22ccec5:jp/index.html          # 日本語トップ
+git show 22ccec5:speechlab/index.html   # SpeechLab サポートページ
+git checkout 22ccec5 -- jp/             # 作業ツリーへ復元する場合
 ```
 
-## Deployment
-
-This site is deployed via GitHub Pages from the `main` branch root.
-
-**To enable GitHub Pages:**
-1. Go to repository **Settings**
-2. Click **Pages** in the left sidebar
-3. Under **Source**, select **Deploy from a branch**
-4. Set branch to `main` and folder to `/ (root)`
-5. Click **Save**
-
-The site will be live at: `https://labphonlab.github.io/go-on-research/`
-
-## Legal
-
-© 2025 合同会社語音 / 語音研究所 · 語音出版. All rights reserved.
+SpeechLab のサポート内容（v1.0 の機能一覧・FAQ・オンデバイス処理の説明）は具体的で、
+App Store 提出時にそのまま使えます。公開時は公式サイトの
+[`src/data/catalog.ts`](https://github.com/labphonlab/go-on-llc/blob/main/src/data/catalog.ts)
+へ移し、`status` を `released` にすると `/support` に反映されます。
