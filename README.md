@@ -1,7 +1,7 @@
 # go-on-research
 
 このリポジトリが配信していた「語音研究所 / Goon Research Institute」サイトは、
-**合同会社語音の公式サイトへ統合しました**。
+**語音研究所（旧・合同会社語音）の公式サイトへ統合しました**。
 
 - 統合先: https://labphonlab.github.io/go-on-llc/ （リポジトリ: [labphonlab/go-on-llc](https://github.com/labphonlab/go-on-llc)）
 - 独自ドメイン `goonresearch.jp` の開通後は、そちらへ自動で転送されます。
